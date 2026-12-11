@@ -1,7 +1,7 @@
 # Central de Gestão (versão primária)
 
 Protótipo navegável de um sistema de gestão próprio para uma equipe de serviços, no lugar de uma ferramenta paga por usuário.
-Empresa e dados fictícios ("Vértice Serviços").
+Empresa e dados fictícios ("NOME DA EMPRESA").
 
 - **Visão da gerente:** vendas, leads por canal, tarefas paradas por pessoa, alertas, agenda e campanhas num quadro só
 - **Meu dia:** cada pessoa vê só o que é dela (troque em "Entrar como")
