@@ -1,14 +1,22 @@
-# Central de Gestão (versão primária)
+# Central de Gestão 2.0
 
-Protótipo navegável de um sistema de gestão próprio para uma equipe de serviços, no lugar de uma ferramenta paga por usuário.
-Empresa e dados fictícios ("NOME DA EMPRESA").
+Sistema próprio de gestão de tarefas e equipe (substituto do ClickUp), feito como versão primária navegável.
+Dados fictícios guardados no navegador (localStorage). O nome do cliente aparece como **NOME DA EMPRESA**.
 
-- **Visão da gerente:** vendas, leads por canal, tarefas paradas por pessoa, alertas, agenda e campanhas num quadro só
-- **Meu dia:** cada pessoa vê só o que é dela (troque em "Entrar como")
-- **Tarefas:** lista e quadro (arraste os cartões), filtros por área e pessoa, nova tarefa
-- **Agenda:** semana da equipe ou por pessoa, sem horário duplicado
-- **Automações:** regras "quando / se / faça" que geram avisos
-- **Integrações:** canais de vendas e marketing; cada lead vira tarefa para quem está na vez
+## Rodar
+Abra `index.html` no navegador (sem build). Na Vercel: preset **Other**, sem comando de build.
 
-Uma página só (HTML, CSS e JS, sem build). Os dados ficam no navegador; "Restaurar exemplo" volta ao início.
-Publicar na Vercel: importar o repositório, preset **Other**, sem comando de build.
+## O que tem
+- **Espaços > Listas > Tarefas > Subtarefas**, status por espaço (A fazer / Em andamento / Concluído / Fechado), campos personalizados, etiquetas, prioridade, datas, recorrência, checklists, dependências, observadores.
+- **Visões** por lista: Lista (edição na linha), Quadro (arrastar), Calendário, Linha do tempo e Carga da equipe; filtros e agrupamentos salvos por local.
+- **Tarefa** em painel lateral: comentários com @menção, histórico completo, duplicar, mover, link direto.
+- **Minhas tarefas** (Em atraso / Hoje / Próximos 7 dias / Sem data), **Caixa de entrada** (Principal, Outro, Mais tarde, Removidas; atalhos E/U/Z) e **lembretes**.
+- **Automações** de verdade: gatilho + condições + várias ações, frase em português, 12 modelos prontos, rodízio de responsáveis, variáveis ({Tarefa}, {Responsável}), histórico exportável em CSV, "tentar de novo", limite contra laço infinito, "Avançar 1 dia" para simular o tempo.
+- **Painéis** com catálogo de cartões, edição e clique no gráfico para ver as tarefas.
+- **Agenda** de compromissos com conflito de horário, **Formulários** públicos que viram tarefa, **Integrações** e webhooks (simulados), **Equipe e permissões** (admin, membro, só leitura), "Entrar como" para testar cada pessoa.
+- Desfazer (Ctrl+Z), modo escuro, layout para celular.
+
+Fora desta versão: documentos, quadro branco, chat, sprints e mapa mental. Assistente de IA é adicional.
+
+## Arquivos
+`index.html`, `css/app.css`, `js/` (dados, nucleo, automacoes, tarefa, telas, extras, app).
