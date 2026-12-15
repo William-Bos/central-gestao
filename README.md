@@ -1,22 +1,22 @@
-# Central de Gestão 2.0
+# Central de Gestão · sistema próprio de tarefas e equipe
 
-Sistema próprio de gestão de tarefas e equipe (substituto do ClickUp), feito como versão primária navegável.
-Dados fictícios guardados no navegador (localStorage). O nome do cliente aparece como **NOME DA EMPRESA**.
+Sistema de gestão de tarefas e equipe feito sob medida para substituir ferramentas como o ClickUp: tudo o que a empresa usa no dia a dia, sem pagar por usuário e sem o que ninguém usa.
 
-## Rodar
-Abra `index.html` no navegador (sem build). Na Vercel: preset **Other**, sem comando de build.
+**[Ver a demonstração](https://central-gestao-neon.vercel.app)**
+
+![Central de Gestão](docs/prints/capa.webp)
 
 ## O que tem
-- **Espaços > Listas > Tarefas > Subtarefas**, status por espaço (A fazer / Em andamento / Concluído / Fechado), campos personalizados, etiquetas, prioridade, datas, recorrência, checklists, dependências, observadores.
-- **Visões** por lista: Lista (edição na linha), Quadro (arrastar), Calendário, Linha do tempo e Carga da equipe; filtros e agrupamentos salvos por local.
-- **Tarefa** em painel lateral: comentários com @menção, histórico completo, duplicar, mover, link direto.
-- **Minhas tarefas** (Em atraso / Hoje / Próximos 7 dias / Sem data), **Caixa de entrada** (Principal, Outro, Mais tarde, Removidas; atalhos E/U/Z) e **lembretes**.
-- **Automações** de verdade: gatilho + condições + várias ações, frase em português, 12 modelos prontos, rodízio de responsáveis, variáveis ({Tarefa}, {Responsável}), histórico exportável em CSV, "tentar de novo", limite contra laço infinito, "Avançar 1 dia" para simular o tempo.
-- **Painéis** com catálogo de cartões, edição e clique no gráfico para ver as tarefas.
-- **Agenda** de compromissos com conflito de horário, **Formulários** públicos que viram tarefa, **Integrações** e webhooks (simulados), **Equipe e permissões** (admin, membro, só leitura), "Entrar como" para testar cada pessoa.
-- Desfazer (Ctrl+Z), modo escuro, layout para celular.
+- **Organização**: espaços, listas, tarefas e subtarefas, com status, prioridade, datas, recorrência, checklists, etiquetas e campos personalizados.
+- **Visões**: lista, quadro (arrastar), calendário, linha do tempo e carga da equipe, com filtros salvos.
+- **Tarefa completa**: comentários com @menção, histórico, dependências e link direto.
+- **Meu dia**: tarefas em atraso, de hoje e da semana, caixa de entrada e lembretes.
+- **Automações**: "quando acontecer isso, faça aquilo", com modelos prontos e rodízio de responsáveis.
+- **Painéis** com gráficos clicáveis, **agenda** com aviso de conflito e **formulários** que viram tarefa.
+- **Equipe e permissões** (administrador, membro, só leitura), modo escuro e versão para celular.
 
-Fora desta versão: documentos, quadro branco, chat, sprints e mapa mental. Assistente de IA é adicional.
+**Tecnologias:** HTML, CSS e JavaScript, sem instalação: abre direto no navegador.
 
-## Arquivos
-`index.html`, `css/app.css`, `js/` (dados, nucleo, automacoes, tarefa, telas, extras, app).
+> Demonstração: empresa, pessoas e tarefas são fictícias; os dados ficam salvos só no navegador.
+
+<sub>Documentação técnica: [docs/TECNICO.md](docs/TECNICO.md)</sub>
